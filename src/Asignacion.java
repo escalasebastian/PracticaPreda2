@@ -13,9 +13,9 @@ public class Asignacion {
         return aula;
     }
 
-    public int getCurso() {
-        return curso;
-    }
+//    public int getCurso() {
+//        return curso;
+//    }
 
     public int getProfesor() {
         return profesor;

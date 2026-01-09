@@ -1,5 +1,5 @@
 public class DatosEntrada {
-    private int n;  // número de cursos/aulas/profesores
+    private int n;
 
     public DatosEntrada(int n) {
         this.n = n;
@@ -11,6 +11,6 @@ public class DatosEntrada {
 
     @Override
     public String toString() {
-        return "DatosEntrada{n=" + n + "}";
+        return "DatosEntrada =" + n + " ";
     }
 }

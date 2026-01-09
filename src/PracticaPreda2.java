@@ -9,16 +9,16 @@ public class PracticaPreda2 {
         String ficheroEntrada = null;
         String ficheroSalida = null;
 
-        for (int i = 0; i < args.length; i++) {
-            if (args[i].equals("-t")) {
+        for (String arg : args) {
+            if (arg.equals("-t")) {
                 traza = true;
-            } else if (args[i].equals("-h")) {
+            } else if (arg.equals("-h")) {
                 mostrarAyuda();
                 return;
             } else if (ficheroEntrada == null) {
-                ficheroEntrada = args[i];
+                ficheroEntrada = arg;
             } else if (ficheroSalida == null) {
-                ficheroSalida = args[i];
+                ficheroSalida = arg;
             }
         }
 
@@ -31,20 +31,17 @@ public class PracticaPreda2 {
 
     private static void ejecutarAsignacion(boolean traza, String ficheroEntrada, String ficheroSalida) {
         try {
-            // Leer datos de entrada
             DatosEntrada datos = LectorEntrada.leer(ficheroEntrada);
 
             if (!validarDatos(datos)) {
                 return;
             }
 
-            // Crear escuela y resolver
             Escuela escuela = new Escuela(datos.getN());
             SolverBacktracking solver = new SolverBacktracking(escuela, traza);
             ResultadoAsignacion resultado = solver.resolver();
 
-            // Guardar o mostrar resultado
-            if (ficheroSalida != null) {
+            if (ficheroSalida != null) { // Guardar o mostrar resultado
                 resultado.guardarEnFichero(ficheroSalida);
                 System.out.println("Solución guardada en: " + ficheroSalida);
             } else {
