@@ -1,10 +1,10 @@
-public class SolverBacktracking {
+public class VueltaAtras {
     private Escuela escuela;
     private boolean traza;
     private boolean exito;
     private int intentos;
 
-    public SolverBacktracking(Escuela escuela, boolean traza) {
+    public VueltaAtras(Escuela escuela, boolean traza) {
         this.escuela = escuela;
         this.traza = traza;
         this.exito = false;

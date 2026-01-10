@@ -38,7 +38,7 @@ public class PracticaPreda2 {
             }
 
             Escuela escuela = new Escuela(datos.getN());
-            SolverBacktracking solver = new SolverBacktracking(escuela, traza);
+            VueltaAtras solver = new VueltaAtras(escuela, traza);
             ResultadoAsignacion resultado = solver.resolver();
 
             if (ficheroSalida != null) { // Guardar o mostrar resultado
